@@ -24,7 +24,7 @@ public class Addtransaction extends JFrame {
         this.userId = userId;
 
 <<<<<<< HEAD
-        setTitle("KuberManager - Add Transaction");
+        setTitle("java crew - Add Transaction");
 =======
         setTitle("java crew - Add Transaction");
 >>>>>>> origin/main
