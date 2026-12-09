@@ -23,7 +23,11 @@ public class Addtransaction extends JFrame {
     public Addtransaction(int userId) {
         this.userId = userId;
 
+<<<<<<< HEAD
         setTitle("KuberManager - Add Transaction");
+=======
+        setTitle("java crew - Add Transaction");
+>>>>>>> origin/main
         setSize(500, 600);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -44,7 +48,11 @@ public class Addtransaction extends JFrame {
                 )
         );
 
+<<<<<<< HEAD
         // ================= TITLE =================
+=======
+        //TITLE
+>>>>>>> origin/main
 
         JLabel title =
                 new JLabel("Add Transaction");

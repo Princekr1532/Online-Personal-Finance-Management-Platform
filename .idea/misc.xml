@@ -5,8 +5,11 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/src/pom.xml" />
+<<<<<<< HEAD
         <option value="$PROJECT_DIR$/kuber-web/pom.xml" />
         <option value="$PROJECT_DIR$/pom.xml" />
+=======
+>>>>>>> origin/main
       </list>
     </option>
   </component>

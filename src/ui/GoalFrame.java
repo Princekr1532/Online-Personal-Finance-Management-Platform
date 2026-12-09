@@ -31,7 +31,11 @@ public class GoalFrame extends JFrame {
     public GoalFrame(int userId) {
         this.userId = userId;
 
+<<<<<<< HEAD
         setTitle("Kuber Manager | Financial Goals");
+=======
+        setTitle("Java Crew | Financial Goals");
+>>>>>>> origin/main
         setSize(1000, 650);
         setMinimumSize(new Dimension(850, 550));
         setLocationRelativeTo(null);

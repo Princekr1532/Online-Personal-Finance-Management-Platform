@@ -27,7 +27,11 @@ bin/
 .vscode/
 
 ### Mac OS ###
+<<<<<<< HEAD
 .DS_Store
 target/
 **/target/
 *.log
+=======
+.DS_Store
+>>>>>>> origin/main

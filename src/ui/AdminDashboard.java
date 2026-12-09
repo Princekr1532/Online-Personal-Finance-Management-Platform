@@ -15,14 +15,23 @@ public class AdminDashboard extends JFrame {
     private final Color background = new Color(15, 23, 42);
     private final Color sidebarColor = new Color(17, 24, 39);
     private final Color cardColor = new Color(30, 41, 59);
+<<<<<<< HEAD
     private final Color green = new Color(34, 197, 94);
     private final Color textColor = new Color(248, 250, 252);
+=======
+    private final Color green = new Color(34, 140, 197);
+    private final Color textColor = new Color(248, 250, 252, 242);
+>>>>>>> origin/main
     private final Color mutedColor = new Color(148, 163, 184);
 
     public AdminDashboard(int adminId) {
         this.adminId = adminId;
 
+<<<<<<< HEAD
         setTitle("Kuber Manager | Admin Dashboard");
+=======
+        setTitle("Java Crew | Admin Dashboard");
+>>>>>>> origin/main
         setSize(1100, 680);
         setMinimumSize(new Dimension(900, 580));
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
@@ -40,7 +49,11 @@ public class AdminDashboard extends JFrame {
         );
         sidebar.setLayout(new BoxLayout(sidebar, BoxLayout.Y_AXIS));
 
+<<<<<<< HEAD
         JLabel logo = new JLabel("KUBER MANAGER");
+=======
+        JLabel logo = new JLabel("Java Crew");
+>>>>>>> origin/main
         logo.setFont(new Font("Arial", Font.BOLD, 20));
         logo.setForeground(green);
         logo.setAlignmentX(Component.LEFT_ALIGNMENT);

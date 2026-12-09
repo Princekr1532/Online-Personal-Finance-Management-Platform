@@ -45,7 +45,11 @@ public class TransactionHistory extends JFrame {
 
     public TransactionHistory(int userId) {
 
+<<<<<<< HEAD
         setTitle("Transaction History - Kuber Manager");
+=======
+        setTitle("Transaction History - Java Crew");
+>>>>>>> origin/main
         setSize(1100, 600);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);

@@ -22,7 +22,11 @@ public class SignupFrame extends JFrame {
 
     public SignupFrame() {
 
+<<<<<<< HEAD
         setTitle("KuberManneger - Create Account");
+=======
+        setTitle("JAVA CREW - Create Account");
+>>>>>>> origin/main
         setSize(900, 600);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -32,9 +36,15 @@ public class SignupFrame extends JFrame {
         JPanel mainPanel = new JPanel(new BorderLayout());
         mainPanel.setBackground(BACKGROUND);
 
+<<<<<<< HEAD
 
         // LEFT SIDE - BRANDING
 
+=======
+        // =========================
+        // LEFT SIDE - BRANDING
+        // =========================
+>>>>>>> origin/main
 
         JPanel leftPanel = new JPanel();
         leftPanel.setPreferredSize(new Dimension(400, 600));
@@ -44,7 +54,11 @@ public class SignupFrame extends JFrame {
                 new EmptyBorder(70, 50, 50, 50)
         );
 
+<<<<<<< HEAD
         JLabel logo = new JLabel("KuberMannager");
+=======
+        JLabel logo = new JLabel("JAVA CREW");
+>>>>>>> origin/main
         logo.setFont(
                 new Font("Arial", Font.BOLD, 32)
         );
@@ -87,9 +101,15 @@ public class SignupFrame extends JFrame {
         leftPanel.add(Box.createVerticalStrut(20));
         leftPanel.add(description);
 
+<<<<<<< HEAD
 
         // RIGHT SIDE
 
+=======
+        // =========================
+        // RIGHT SIDE
+        // =========================
+>>>>>>> origin/main
 
         JPanel rightPanel = new JPanel(new GridBagLayout());
         rightPanel.setBackground(BACKGROUND);
@@ -136,9 +156,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(25));
 
+<<<<<<< HEAD
 
         // name section
 
+=======
+        // =========================
+        // NAME
+        // =========================
+>>>>>>> origin/main
 
         JLabel nameLabel = createLabel("Full Name");
 
@@ -152,8 +178,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
+<<<<<<< HEAD
 
        // email section
+=======
+        // =========================
+        // EMAIL
+        // =========================
+
+>>>>>>> origin/main
         JLabel emailLabel = createLabel("Email Address");
 
         emailField = createTextField(
@@ -166,9 +199,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
+<<<<<<< HEAD
 
         // PASSWORD
 
+=======
+        // =========================
+        // PASSWORD
+        // =========================
+>>>>>>> origin/main
 
         JLabel passwordLabel = createLabel("Password");
 
@@ -185,9 +224,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
+<<<<<<< HEAD
 
         // CONFIRM PASSWORD
 
+=======
+        // =========================
+        // CONFIRM PASSWORD
+        // =========================
+>>>>>>> origin/main
 
         JLabel confirmLabel =
                 createLabel("Confirm Password");
@@ -206,9 +251,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(25));
 
+<<<<<<< HEAD
 
         // SIGNUP BUTTON
 
+=======
+        // =========================
+        // SIGNUP BUTTON
+        // =========================
+>>>>>>> origin/main
 
         ModernButton signupButton =
                 new ModernButton(
@@ -231,9 +282,15 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(18));
 
+<<<<<<< HEAD
 
         // LOGIN TEXT
 
+=======
+        // =========================
+        // LOGIN TEXT
+        // =========================
+>>>>>>> origin/main
 
         JPanel loginPanel =
                 new JPanel();
@@ -275,9 +332,15 @@ public class SignupFrame extends JFrame {
         setVisible(true);
     }
 
+<<<<<<< HEAD
 
     // CREATE LABEL
 
+=======
+    // ==========================================
+    // CREATE LABEL
+    // ==========================================
+>>>>>>> origin/main
 
     private JLabel createLabel(String text) {
 
@@ -296,9 +359,15 @@ public class SignupFrame extends JFrame {
         return label;
     }
 
+<<<<<<< HEAD
 
     // TEXT FIELD
 
+=======
+    // ==========================================
+    // TEXT FIELD
+    // ==========================================
+>>>>>>> origin/main
 
     private JTextField createTextField(
             String placeholder
@@ -338,9 +407,15 @@ public class SignupFrame extends JFrame {
         return field;
     }
 
+<<<<<<< HEAD
 
     // PASSWORD FIELD
 
+=======
+    // ==========================================
+    // PASSWORD FIELD
+    // ==========================================
+>>>>>>> origin/main
 
     private void stylePasswordField(
             JPasswordField field,
@@ -376,9 +451,15 @@ public class SignupFrame extends JFrame {
         );
     }
 
+<<<<<<< HEAD
 
     // SIGNUP FUNCTION
 
+=======
+    // ==========================================
+    // SIGNUP FUNCTION
+    // ==========================================
+>>>>>>> origin/main
 
     private void signup() {
 
@@ -428,21 +509,47 @@ public class SignupFrame extends JFrame {
                 "Account created successfully!"
         );
 
+<<<<<<< HEAD
         User u = new User(name,email,password);//pusing the value to user.java
         userDAO d = new userDAO();
         boolean result = userDAO.createUser(u);
         System.out.println(
                 "Name: " + name
         );
+=======
+
+        User u = new User(name, email, password);
+
+        boolean result = userDAO.createUser(u);
+
+        if (result) {
+            JOptionPane.showMessageDialog(
+                    this,
+                    "Account created successfully!"
+            );
+        } else {
+            JOptionPane.showMessageDialog(
+                    this,
+                    "Registration failed. Check the database connection, " +
+                            "table structure, or whether the email already exists."
+            );
+        }
+>>>>>>> origin/main
 
         System.out.println(
                 "Email: " + email
         );
     }
 
+<<<<<<< HEAD
 
     // MESSAGE
 
+=======
+    // ==========================================
+    // MESSAGE
+    // ==========================================
+>>>>>>> origin/main
 
     private void showMessage(
             String message
@@ -451,14 +558,24 @@ public class SignupFrame extends JFrame {
         JOptionPane.showMessageDialog(
                 this,
                 message,
+<<<<<<< HEAD
                 "MoneyMate",
+=======
+                "Java Crew",
+>>>>>>> origin/main
                 JOptionPane.INFORMATION_MESSAGE
         );
     }
 
+<<<<<<< HEAD
 
     // MAIN
 
+=======
+    // ==========================================
+    // MAIN
+    // ==========================================
+>>>>>>> origin/main
 
     public static void main(String[] args) {
 
@@ -467,9 +584,15 @@ public class SignupFrame extends JFrame {
         );
     }
 
+<<<<<<< HEAD
 
     // ROUNDED PANEL
 
+=======
+    // ==========================================
+    // ROUNDED PANEL
+    // ==========================================
+>>>>>>> origin/main
 
     static class RoundedPanel
             extends JPanel {
@@ -518,9 +641,15 @@ public class SignupFrame extends JFrame {
         }
     }
 
+<<<<<<< HEAD
 
     // MODERN BUTTON
 
+=======
+    // ==========================================
+    // MODERN BUTTON
+    // ==========================================
+>>>>>>> origin/main
 
     static class ModernButton
             extends JButton {

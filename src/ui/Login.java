@@ -43,7 +43,11 @@ public class Login extends JFrame {
 
     public Login() {
 
+<<<<<<< HEAD
         setTitle("KuberManager - Login");
+=======
+        setTitle("Java Crew - Login");
+>>>>>>> origin/main
         setSize(900, 600);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -85,7 +89,11 @@ public class Login extends JFrame {
         );
 
         // Logo
+<<<<<<< HEAD
         JLabel logo = new JLabel("KuberManager");
+=======
+        JLabel logo = new JLabel("Java Crew");
+>>>>>>> origin/main
 
         logo.setFont(
                 new Font(
@@ -305,12 +313,16 @@ public class Login extends JFrame {
 
         card.add(passwordField);
 
+<<<<<<< HEAD
 
 
         // FORGOT PASSWORD
 
 
 
+=======
+        // forgot passward
+>>>>>>> origin/main
         JLabel forgotPassword =
                 new JLabel(
                         "Forgot Password?"
@@ -611,7 +623,11 @@ public class Login extends JFrame {
             JOptionPane.showMessageDialog(
                     this,
                     "Please enter email and password.",
+<<<<<<< HEAD
                     "KuberManager",
+=======
+                    "Java Crew",
+>>>>>>> origin/main
                     JOptionPane.WARNING_MESSAGE
             );
             return;
@@ -632,7 +648,11 @@ public class Login extends JFrame {
             JOptionPane.showMessageDialog(
                     this,
                     "Invalid email or password!",
+<<<<<<< HEAD
                     "KuberManager",
+=======
+                    "Java Crew",
+>>>>>>> origin/main
                     JOptionPane.ERROR_MESSAGE
             );
             return;
@@ -676,7 +696,11 @@ public class Login extends JFrame {
         JOptionPane.showMessageDialog(
                 this,
                 "Login Successful!",
+<<<<<<< HEAD
                 "KuberManager",
+=======
+                "Java Crew",
+>>>>>>> origin/main
                 JOptionPane.INFORMATION_MESSAGE
         );
 

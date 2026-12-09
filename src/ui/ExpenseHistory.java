@@ -20,7 +20,11 @@ public class ExpenseHistory extends JFrame {
 
         this.userId = userId;
 
+<<<<<<< HEAD
         setTitle("KuberManager - Expense History");
+=======
+        setTitle("Java Crew - Expense History");
+>>>>>>> origin/main
         setSize(850, 550);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -58,7 +62,11 @@ public class ExpenseHistory extends JFrame {
         );
 
 
+<<<<<<< HEAD
         // ==== TABLE =================
+=======
+        // ================= TABLE =================
+>>>>>>> origin/main
 
         model = new DefaultTableModel();
 

@@ -32,7 +32,11 @@ public class Dashboard extends JFrame {
         double totalBalance =
                 totalIncome - totalExpense;
 
+<<<<<<< HEAD
         setTitle("Personal Money Management");
+=======
+        setTitle("Money Management");
+>>>>>>> origin/main
         setSize(1000, 650);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -49,7 +53,11 @@ public class Dashboard extends JFrame {
         sidebar.setBackground(new Color(30, 35, 45));
         sidebar.setLayout(new BoxLayout(sidebar, BoxLayout.Y_AXIS));
 
+<<<<<<< HEAD
         JLabel logo = new JLabel("  Kuber Manager");
+=======
+        JLabel logo = new JLabel("Java Crew");
+>>>>>>> origin/main
         logo.setForeground(Color.WHITE);
         logo.setFont(new Font("Arial", Font.BOLD, 22));
         logo.setBorder(
@@ -424,8 +432,12 @@ public class Dashboard extends JFrame {
     }
 
 
+<<<<<<< HEAD
     // main
 
+=======
+    // ================= MAIN =================
+>>>>>>> origin/main
 
     public static void main(String[] args) {
 

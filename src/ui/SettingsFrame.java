@@ -10,7 +10,11 @@ public class SettingsFrame extends JFrame {
 
     public SettingsFrame(int userId) {
 
+<<<<<<< HEAD
         setTitle("Settings - Kuber Manager");
+=======
+        setTitle("Settings - Java Crew");
+>>>>>>> origin/main
         setSize(500, 400);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
