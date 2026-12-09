@@ -28,7 +28,7 @@ public class AdminDashboard extends JFrame {
         this.adminId = adminId;
 
 <<<<<<< HEAD
-        setTitle("Kuber Manager | Admin Dashboard");
+        setTitle("java crew | Admin Dashboard");
 =======
         setTitle("Java Crew | Admin Dashboard");
 >>>>>>> origin/main
@@ -50,7 +50,7 @@ public class AdminDashboard extends JFrame {
         sidebar.setLayout(new BoxLayout(sidebar, BoxLayout.Y_AXIS));
 
 <<<<<<< HEAD
-        JLabel logo = new JLabel("KUBER MANAGER");
+        JLabel logo = new JLabel("JAVA CREW");
 =======
         JLabel logo = new JLabel("Java Crew");
 >>>>>>> origin/main
