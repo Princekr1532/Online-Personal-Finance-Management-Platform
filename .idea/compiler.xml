@@ -6,11 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-<<<<<<< HEAD
-        <module name="kuber-web" />
-=======
->>>>>>> origin/main
-        <module name="PersonalMoneyManagement" />
+        <module name="JAVA-CREW" />
       </profile>
     </annotationProcessing>
   </component>
